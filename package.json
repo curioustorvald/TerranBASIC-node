@@ -1,6 +1,6 @@
 {
   "name": "terranbasic",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "BASIC and Haskell living together: a BASIC dialect with closures, currying, monads and higher-order functions",
   "keywords": ["basic", "terranbasic", "interpreter", "functional-programming", "retro", "repl", "cli"],
   "homepage": "https://github.com/curioustorvald/TerranBASIC-node#readme",

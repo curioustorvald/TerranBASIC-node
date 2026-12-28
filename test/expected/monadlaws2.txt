@@ -1,0 +1,12 @@
+
+First law: 'return a >>= k' equals to 'k a'
+KM is value-monad, {42,84}
+KO is value-monad, {42,84}
+
+Second law: 'm >>= return' equals to 'm'
+MM is value-monad, {42,74088}
+MO is value-monad, {42,74088}
+
+Third law: 'm >>= (\x -> k x >>= h)' equals to '(m >>= k) >>= h'
+M1 is value-monad, {69,138,2628072}
+M2 is value-monad, {69,138,2628072}

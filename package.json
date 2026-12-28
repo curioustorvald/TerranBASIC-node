@@ -1,0 +1,31 @@
+{
+  "name": "terranbasic",
+  "version": "1.2.1",
+  "description": "BASIC and Haskell living together: a BASIC dialect with closures, currying, monads and higher-order functions",
+  "keywords": ["basic", "terranbasic", "interpreter", "functional-programming", "retro", "repl", "cli"],
+  "homepage": "https://github.com/curioustorvald/TerranBASIC-node#readme",
+  "bugs": "https://github.com/curioustorvald/TerranBASIC-node/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/curioustorvald/TerranBASIC-node.git"
+  },
+  "license": "MIT",
+  "author": "CuriousTorvald",
+  "type": "commonjs",
+  "bin": {
+    "terranbasic": "bin/terranbasic.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "doc",
+    "COPYING"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node bin/terranbasic.js",
+    "test": "node --test \"test/*.test.js\""
+  }
+}
